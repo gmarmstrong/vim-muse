@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 
 import argparse
-from datamuse import datamuse
-import importlib.util
-import json
 import os
+
+from datamuse import datamuse
 
 api = datamuse.Datamuse()
 parser = argparse.ArgumentParser()
@@ -13,6 +12,9 @@ parser.add_argument("words")
 args = parser.parse_args()
 
 payload = {args.param: args.words, "max": 10}
+api_key = os.environ.get("DATAMUSE_API_KEY")
+if api_key:
+    payload["k"] = api_key
 results = api.words(**payload)
 result_list = []
 for result in results:

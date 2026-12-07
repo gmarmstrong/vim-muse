@@ -186,6 +186,13 @@ Mappings                                             *muse-mappings*
 ====================================================================
 Configuration                                   *muse-configuration*
 
+Datamuse requires an API key for word lookups starting February 1,
+2027. Follow the instructions at https://datamuse.com/api/ to request
+a key. Set `DATAMUSE_API_KEY` in your environment before starting
+Vim, or set it in the current Vim session with: >
+    :let $DATAMUSE_API_KEY = 'your-key'
+<
+
 To modify a mapping (for example, to map `_p` to `muse_rel_com`):
 `:nmap _p <Plug>(muse_rel_com)`
 

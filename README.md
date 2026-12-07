@@ -1,13 +1,8 @@
 # muse
 
 > [!WARNING]
-> **API key required starting February 1, 2027.** From that date, you’ll need
-> your own API key to look up words with `vim-muse`.
-> [See the Datamuse announcement.](https://www.datamuse.com/api/)
->
-> I’ve asked Datamuse how plugin users should get a key and how the plugin
-> should send it. Once I have those details, I expect to publish a major release
-> of `vim-muse` with support for your key and instructions for configuring it in Vim.
+> **API key required for word lookups starting February 1, 2027.** Follow the
+> instructions on the [Datamuse API page](https://datamuse.com/api/) to request a key.
 
 muse is a Vim plugin for writing poetry and prose. It provides features such as
 AABB rhyme suggestions, synonym replacement, and syllable counting. It was
@@ -32,6 +27,11 @@ with `:help muse`.
     - Enter `:MuseInstall` if using `pip3`, or...
     - Install `python-datamuse` and `nltk` from PyPI and run
       `nltk.download('cmudict')` in Python 3
+
+## API key configuration
+
+Set `DATAMUSE_API_KEY` in your environment before starting Vim. For the current
+Vim session, you can also enter `:let $DATAMUSE_API_KEY = 'your-key'`.
 
 ## Updating
 
